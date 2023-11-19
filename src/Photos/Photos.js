@@ -1,0 +1,136 @@
+import React from 'react'
+import './Photos.css'
+import P from '../images/P.jpg'
+import Q from '../images/Q.jpg'
+import P1 from '../images/P1.jpg'
+import H1 from '../images/H1.jpg'
+import H3 from '../images/H3.jpg'
+import H4 from '../images/H4.jpg'
+import H5 from '../images/H5.jpg'
+import H6 from '../images/H6.jpg'
+import H7 from '../images/H7.jpg'
+import H8 from '../images/H8.jpg'
+import H9 from '../images/H9.jpg'
+import B1 from '../images/B1.jpg'
+import BE2 from '../images/BE2.jpg'
+import BE3 from '../images/BE3.jpg'
+import BE4 from '../images/BE4.jpg'
+import BE8 from '../images/BE8.jpg'
+import BE6 from '../images/BE6.jpg'
+import BE7 from '../images/BE7.jpg'
+import BE10 from '../images/BE10.jpg'
+import BE9 from '../images/BE9.jpg'
+import RP1 from '../images/RP1.webp'
+import RP2 from '../images/RP2.jpg'
+import RP3 from '../images/RP3.jpg'
+import RP4 from '../images/RP4.jpg'
+import RP5 from '../images/RP5.jpg'
+import RP6 from '../images/RP6.jpg'
+import L15 from '../images/L15.jpeg'
+import P5 from '../images/P5.jpg'
+import Navbar from '../Navbar/Navbar'
+function Photos() {
+  return (
+    <div className='gw'>
+      <Navbar />
+      <div>
+        <h1 id='Phead'>ROYAL PALACE AND CLOSE TO HISTORY</h1>
+      </div>
+      <div className='grid-wrapper'>
+        <div className='wide'>
+          <img src={L15} />
+        </div>
+        <div>
+          <img src={P} />
+        </div>
+        <div>
+          <img src={RP1} />
+        </div>
+        <div className='tall'>
+          <img src={RP3} />
+        </div>
+        <div className='wide'>
+          <img src={RP2} />
+        </div>
+        <div className='big'>
+          <img src={RP4} />
+        </div>
+        <div>
+          <img src={RP5} />
+        </div>
+        <div>
+          <img src={RP6} />
+        </div>
+        <div>
+          <img src={Q} />
+        </div>
+      </div>
+      <div>
+        <h1 id='Phead'>TREKKING AND BEAUTY AT THE PEAK</h1>
+      </div>
+      <div className='grid-wrapper'>
+        <div className='wide'>
+          <img src={P1} />
+        </div>
+        <div>
+          <img src={H1} />
+        </div>
+        <div >
+          <img src={H9} />
+        </div>
+        <div className='tall'>
+          <img src={H3} />
+        </div>
+        <div className='wide'>
+          <img src={H4} />
+        </div>
+        <div className='big' >
+          <img src={H5} />
+        </div>
+        <div >
+          <img src={H6} />
+        </div>
+        <div>
+          <img src={H7} />
+        </div>
+        <div >
+          <img src={H8} />
+        </div>
+      </div>
+      <div> 
+        <h1 id='Phead'>BEACH AND SONG OF THE SEAS</h1>
+      </div>
+      <div className='grid-wrapper'>
+        <div className='wide'>
+          <img src={B1} />
+        </div>
+        <div>
+          <img src={BE2} />
+        </div>
+        <div>
+          <img src={BE3} />
+        </div>
+        <div className='tall'>
+          <img src={BE4} />
+        </div>
+        <div className='wide'>
+          <img src={BE8} />
+        </div>
+        <div className='big'>
+          <img src={BE6} />
+        </div>
+        <div>
+          <img src={BE7} />
+        </div>
+        <div>
+          <img src={BE10} />
+        </div>
+        <div>
+          <img src={BE9} />
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default Photos

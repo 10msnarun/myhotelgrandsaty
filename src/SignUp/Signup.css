@@ -1,0 +1,79 @@
+#b1 {
+    background-color: transparent;
+    box-shadow: 0 0 50px black;
+    backdrop-filter: blur(3px);
+    border: 4px solid white;
+    border-radius: 20px;
+    height: 620px;
+    top: 50%;
+    left: 50%;
+    /* transform: translate(50%,50%); */
+  }
+  h2{
+  color:black;
+  }
+  .body {
+    display: flex;
+    justify-content: flex-end;
+    background-image: url(../images/B2.jpg) ;
+    /* position: center; */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    /* object-fit: cover; */
+    height: 100%;
+    width: 100%;
+    
+    
+  }
+  
+  .new {
+    padding-top: 30px;
+    font-size: 20px;
+    color: white;
+  }
+  
+  /* .line {
+    border-left: 6px solid white;
+    height: 520px;
+    position: absolute;
+    left: 50%;
+    margin-left: -4px;
+    top: 130px;
+  } */
+  
+  .button{
+   rotate: 325deg;
+   font-weight: bold;
+   width: 190px;
+   height: 50px;
+   border-radius: 40px;
+   font-size:30px;
+   background: rgb(23, 121, 234);
+   color:white;
+  }
+  .button:hover {
+    transition: 0.5s;
+    cursor: pointer;
+    background-color: rgb(44, 157, 238);
+  }
+  
+  .new2:hover {
+    color: rgb(123, 15, 224);
+  }
+  .buttonStyle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    rotate: 35deg;
+    
+  }
+  .up
+  {
+    background: transparent;
+  }
+  .TextField
+  {
+    background: transparent;
+  }

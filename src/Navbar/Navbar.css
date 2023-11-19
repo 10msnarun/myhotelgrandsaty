@@ -1,0 +1,78 @@
+*{
+    text-decoration: none;
+}
+
+.navbar
+{
+    padding-left: 15px;
+    padding-right: 15px;
+    position:fixed;
+    background-color:#7A431D;
+    font-family:'Times New Roman', Times, serif;
+    width: 100%;
+    top:0px;
+    align-items: start;
+    z-index: 1;
+    font-size:15px;
+}
+/* .back{
+    background-image: url(../images/L.jpg);
+    min-height: 70vh;
+    object-fit: cover;
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  object-fit: cover;
+  position: center;
+} */
+
+.navdiv
+{
+    display:flex;
+    padding: 1px 16px;
+    height:50px;
+    align-items: center;
+    justify-content: space-between  ;
+}
+li{
+    list-style: none;
+    display: inline-block;
+}
+.l1
+{
+    justify-content: center;
+    align-items: center;
+}
+li a{
+    color:white;
+    font-size: 21px;
+    font-weight:600;
+    margin-right: 25px;
+}
+li a:hover
+{
+    background-color: white;
+    color:#563727;
+    border-radius: 30px;
+    padding:11px;
+    transition: 0.6s;
+    font-size: 25px;
+}
+button{
+    background-color: rgb(159, 158, 158);
+    margin-left: 10px;
+    padding: 10px;
+    width: 150px;
+    height: 40px;
+    font-weight: 550;
+    color: black;
+    font-size: 15px;
+    cursor: pointer;
+    float: right;
+    border-radius: 15px;
+}
+button:hover
+{
+    background-color: rgb(189, 184, 184);
+}

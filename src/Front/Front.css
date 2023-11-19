@@ -1,0 +1,61 @@
+body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.buttons {
+    display: flex;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    gap: 70%;
+}
+
+.bton {
+    padding: 10px 40px;
+    font-size: 70px;
+    border-radius: 50px;
+    color: white;
+    background-color: rgb(235, 204, 4);
+    font-weight: bold;
+    border-width: 5px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    height: 280px;
+    width: 280px;
+    display: grid;
+    background: transparent;
+    backdrop-filter: blur(5px);
+    border: 10px solid white;
+}
+
+.bton:hover {
+    background-color:white;
+    cursor: pointer;
+    transition: 0.5s;
+    color:black;
+}
+
+.ic {
+    padding-left: 20%;
+}
+
+.btn {
+    height: 100px;
+}
+
+.vid {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.head {
+    height: 100vh;
+    width: 100%;
+
+}

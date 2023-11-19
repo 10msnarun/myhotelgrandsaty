@@ -1,0 +1,52 @@
+.d {
+   height: 250px;
+   padding: 15px;
+   border-radius: 50px;
+}
+
+.back3 {
+   margin: 20px;
+   display: flex;
+   background-image: url(../images/D6.jpg);
+   border: 5px solid rgb(144, 107, 77);
+   border-radius: 45px;
+}
+
+#H1 {
+   position: absolute;
+   top: 35%;
+   left: 35%;
+   transform: translate(-50%, -50%);
+   /* align-items: center;
+    justify-content: center;
+    text-align: center; */
+   width: 100%;
+   font-size: 90px;
+   font-weight: 100;
+   font-family: "Open sans";
+   color: black;
+   font-weight: bold;
+   color:rgb(16, 10, 10);
+}
+
+#p1 {
+   position: absolute;
+   top: 50%;
+   left: 0%;
+   transform: translate(-10%, -50%);
+   width: 100%;
+   /* color: ; */
+   font-weight: 700;
+   color: wheat;
+}
+
+#hr {
+   width: 80%;
+   border: 3px solid white;
+   border-radius: 45px;
+   position: absolute;
+   top: 43%;
+   left: 10%;
+   transform: translate(-10%, -50%);
+
+}

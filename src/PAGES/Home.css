@@ -1,6 +1,6 @@
 body
 {
-background-image: url('../images/AD1.webp');
+background-image: url('../images/B3.webp');
 }
 .back0
 {
@@ -75,7 +75,7 @@ p{
     font-weight: 100;
     font-family:"Open sans";
     text-decoration: none;
-    color: rgb(206, 96, 32);
+    backdrop-filter: blur(2px);
 }
 .Lb
 {
@@ -124,7 +124,8 @@ cursor: pointer;
     font-weight: bold;
 }
 #p{
-    color: black;
+    color: white;
+    margin-top: 50px;
 }
 #h2
 {
@@ -163,7 +164,7 @@ cursor: pointer;
     display: flex;
     justify-content: center;
     flex-direction: column;
-    transition: 2s;
+    transition: 1.3s;
 }
 .mtitle
 {
@@ -174,7 +175,7 @@ cursor: pointer;
 .subtitle{
     font-size: 22px;
     font-weight: bold;
-    color:black;
+    color: white;
 }
 #exp
 {
@@ -183,6 +184,7 @@ cursor: pointer;
     border: 3.5px solid black;
     border-radius: 15px;
     margin-left: 35%;
+    margin-top: 30px;
 }
 .b1:hover .intro{
    right: 0;
@@ -219,4 +221,12 @@ cursor: pointer;
     position: absolute;
     top: 30%;
     left: 70%;
+}
+.logo1
+{
+    position: absolute;
+    top: 25%;
+    left: 15%;
+    transform: translate(-50%,-50%); 
+    height: 620px;
 }

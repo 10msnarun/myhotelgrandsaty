@@ -16,7 +16,6 @@ function Wedding() {
                 </p>
                 <button id='bwed'>Book Now</button>
             </div>
-
         </div>
     )
 }

@@ -33,7 +33,7 @@ function Admin() {
             </div>
             <br />
             <div className='but log'>
-              <button className='login20' id='logi2' type='submit'  onClick={() => navigate("/Aroom")}>Login</button>
+              <button className='login20' id='logi2' type='submit'  onClick={() => navigate("/Aprice")}>Login</button>
             </div>
           </form>
         </div>

@@ -27,6 +27,7 @@
    color: black;
    font-weight: bold;
    color:rgb(16, 10, 10);
+   backdrop-filter: blur(3px);
 }
 
 #p1 {
@@ -37,7 +38,8 @@
    width: 100%;
    /* color: ; */
    font-weight: 700;
-   color: wheat;
+   color: black;
+   backdrop-filter: blur(3px);
 }
 
 #hr {

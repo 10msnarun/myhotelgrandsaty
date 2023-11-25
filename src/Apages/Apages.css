@@ -5,7 +5,7 @@
     box-shadow: 0 0 30px black;
     border: 3px solid black;
     left: 50%;
-    top: 50%;
+    top: 53%;
     transform: translate(-50%,-50%);
     position:absolute;
     width: 80%;
@@ -47,9 +47,16 @@ span{
 #Ais:hover
 {
     background-color: rgb(51, 44, 44);
+    transition: 0.4s;
 }
 #h4
 {
     font-size: 1.7em;
     margin-top: 30px;
+}
+.Aform h1{
+    font-size: 60px;
+}
+.Aform h4{
+    text-decoration: underline;
 }

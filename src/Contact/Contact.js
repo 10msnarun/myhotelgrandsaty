@@ -4,7 +4,6 @@ import './Contact.css'
 import CallIcon from '@mui/icons-material/Call';
 import LocationOnIcon from '@mui/icons-material/LocationOn';
 import EmailIcon from '@mui/icons-material/Email';
-import C2 from "../images/C2.jpg"
 function Contact() {
   return (
     <div>

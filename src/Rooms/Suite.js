@@ -3,8 +3,8 @@ import './AC.css'
 import Navbar from '../Navbar/Navbar'
 import { useState } from 'react';
 const Suite = () => {
-  const [selectedDay, setSelectedDay] = useState(" ");
-  const [selectedRoomNum, setSelectedRoomNum] = useState(" ");
+  const [selectedDay, setSelectedDay] = useState("1");
+  const [selectedRoomNum, setSelectedRoomNum] = useState("1");
   const [selectedBedType, setSelectedBedType] = useState("c1");
   const bedPrices = {
     SB: 2500,
@@ -41,11 +41,11 @@ const Suite = () => {
         <p class="title">Book Suite Rooms</p>
         <label>
           <h3>NO. of Days</h3>
-          <input class="input" type="number" placeholder="Enter days" required="" value={selectedDay} onChange={handleDayChange} />
+          <input id='fiin' class="input"  min="1" type='number' required="" value={selectedDay} onChange={handleDayChange} />
         </label>
         <label>
           <h3>NO. of Rooms</h3>
-          <input class="input" type="number" placeholder="Enter....." required="" value={selectedRoomNum} onChange={handleRoomNumChange} />
+          <input class="input" type="number"  min="1" required="" value={selectedRoomNum} onChange={handleRoomNumChange} />
         </label>
         <label>
           <h3>Room Type</h3>

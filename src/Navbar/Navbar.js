@@ -1,5 +1,6 @@
 import React from 'react'
 import "./Navbar.css"
+import mylogo1 from "../images/mylogo1.png";
 import { useNavigate } from 'react-router-dom';
 
 
@@ -9,7 +10,7 @@ function Navbar() {
         <div className='back'>
             <nav className='navbar'>
                 <div className='navdiv'>
-                    <div className='logo'></div>
+                <div> <img className='logo2' src={mylogo1}></img></div>
                     <ul>
                         <li classname='l1'><a href='#' onClick={() => navigate("/Home")}>Home</a></li>
                         <li classname='l1'><a href='#' onClick={() => navigate("/Room")}>Rooms</a></li>

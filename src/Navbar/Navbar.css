@@ -4,7 +4,7 @@
 
 .navbar
 {
-    padding-left: 15px;
+    padding-left: 1px;
     padding-right: 15px;
     position:fixed;
     background-color:#7A431D;
@@ -75,4 +75,9 @@ button{
 button:hover
 {
     background-color: rgb(189, 184, 184);
+}
+.logo2
+{
+height:150px ;
+float: left;
 }

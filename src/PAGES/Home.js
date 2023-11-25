@@ -3,11 +3,12 @@ import Navbar from '../Navbar/Navbar'
 import './Home.css'
 // import L9 from "../images/L9.crdownload";
 import B4 from "../images/B4.jpg";
+import BT from "../images/BT.jpg";
+import mylogo1 from "../images/mylogo1.png";
 import L from "../images/L.jpg";
 import Q from "../images/Q.jpg";
 import L2 from "../images/L2.jpeg";
 import L15 from "../images/L15.jpeg";
-import BT from "../images/BT.jpg";
 import HotelIcon from '@mui/icons-material/Hotel';
 import RestaurantIcon from '@mui/icons-material/Restaurant';
 import { useNavigate } from 'react-router-dom';
@@ -25,7 +26,7 @@ function Home() {
       </div>
       <div className='back1'>
         <img className='back0' src={B4} />
-        <h1 className='Hp1'>GRANDSTAY</h1>
+        <div> <img className='logo1' src={mylogo1}></img></div>
         <button id='bs' onClick={() => navigate("/Room")}>BOOK NOW</button>
         <hr id='hr'></hr>
         <h1 id='H3'>GRAND EXPERIENCE OF LUXURY AND CLOSE TO NATURE</h1>
@@ -106,10 +107,7 @@ function Home() {
           The mission of the Hotel Grand is to put hospitality services on the highest level in order to satisfy the demands and expectations of guests. Our aim is to make the Hotel Grand a place for encounters, business success, pleasant meetings and gala ceremonies.
         </p>
       </div>
-      <div className='last'>
-        <a href='./Home'><img className='bt' src={BT} ></img></a>
-        <p>BACK TO TOP</p>
-      </div>
+      <a href="/Home"><img className='bt' src={BT} ></img></a>
     </div>
 
   )

@@ -18,10 +18,23 @@ import Wedding from './Wedding/Wedding';
 import Aroom from './Apages/Aroom';
 import Aprice from './Apages/Aprice';
 import Amessage from './Apages/Amessage';
+import Loader from './Loader/Loader';
 
 function App() {
+  const [loading, setLoading] = useState(true);
+  useEffect(() => {
+    const fetchData = async () => {
+      setTimeout(() => {
+        setLoading(false); 
+      }, 2000);
+    };
+    fetchData();
+  }, []);
   return (
     <div className="App">
+        {loading ? (
+        <Loader />
+      ) : (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Front />} />
@@ -45,6 +58,7 @@ function App() {
           <Route path="Amessage" element={<Amessage />} />
         </Routes>
       </BrowserRouter>
+       )}
     </div>
   );
 }

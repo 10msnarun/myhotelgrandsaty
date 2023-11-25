@@ -1,10 +1,13 @@
 import React from 'react'
 import './Apages.css'
 import Anav from '../Anav/Anav'
+import AD1 from '../images/AD1.webp'
+
 function Aprice() {
   return (
     <div className='adback'>
-       <Anav />
+      <Anav />
+      <img src={AD1}></img>
       <div>
         <div className='A1form'>
           <div className='Abox'>

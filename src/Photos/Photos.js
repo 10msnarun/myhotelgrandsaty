@@ -29,107 +29,127 @@ import RP6 from '../images/RP6.jpg'
 import L15 from '../images/L15.jpeg'
 import P5 from '../images/P5.jpg'
 import Navbar from '../Navbar/Navbar'
+import Loader from '../Loader/Loader';
+import { useEffect, useState } from 'react';
+
+
+
 function Photos() {
+  const [loading, setLoading] = useState(true);
+  useEffect(() => {
+    const fetchData = async () => {
+      setTimeout(() => {
+        setLoading(false);
+      }, 2000);
+    };
+    fetchData();
+  }, []);
   return (
-    <div className='gw'>
-      <Navbar />
-      <div>
-        <h1 id='Phead'>ROYAL PALACE AND CLOSE TO HISTORY</h1>
-      </div>
-      <div className='grid-wrapper'>
-        <div className='wide'>
-          <img src={L15} />
+    <>
+      {loading ? (
+        <Loader />
+      ) : (
+        <div className='gw'>
+          <div>
+          <Navbar />
+            <h1 id='Phead'>ROYAL PALACE AND CLOSE TO HISTORY</h1>
+          </div>
+          <div className='grid-wrapper'>
+            <div className='wide'>
+              <img src={L15} loading='lazy' />
+            </div>
+            <div>
+              <img src={P} loading='lazy' />
+            </div>
+            <div>
+              <img src={RP1} loading='lazy'/>
+            </div>
+            <div className='tall'>
+              <img src={RP3} loading='lazy'/>
+            </div>
+            <div className='wide'>
+              <img src={RP2} loading='lazy'/>
+            </div>
+            <div className='big'>
+              <img src={RP4} loading='lazy' />
+            </div>
+            <div>
+              <img src={RP5} loading='lazy'/>
+            </div>
+            <div>
+              <img src={RP6} loading='lazy'/>
+            </div>
+            <div>
+              <img src={Q} loading='lazy'/>
+            </div>
+          </div>
+          <div>
+            <h1 id='Phead'>TREKKING AND BEAUTY AT THE PEAK</h1>
+          </div>
+          <div className='grid-wrapper'>
+            <div className='wide'>
+              <img src={P1} loading='lazy'/>
+            </div>
+            <div>
+              <img src={H1} loading='lazy'/>
+            </div>
+            <div >
+              <img src={H9} loading='lazy'/>
+            </div>
+            <div className='tall'>
+              <img src={H3} loading='lazy'/>
+            </div>
+            <div className='wide'>
+              <img src={H4} />
+            </div>
+            <div className='big' >
+              <img src={H5} loading='lazy'/>
+            </div>
+            <div >
+              <img src={H6} loading='lazy'/>
+            </div>
+            <div>
+              <img src={H7} loading='lazy'/>
+            </div>
+            <div >
+              <img src={H8} loading='lazy'/>
+            </div>
+          </div>
+          <div>
+            <h1 id='Phead'>BEACH AND SONG OF THE SEAS</h1>
+          </div>
+          <div className='grid-wrapper'>
+            <div className='wide'>
+              <img src={B1} loading='lazy'/>
+            </div>
+            <div>
+              <img src={BE2} loading='lazy'/>
+            </div>
+            <div>
+              <img src={BE3} />
+            </div>
+            <div className='tall'>
+              <img src={BE4} loading='lazy'/>
+            </div>
+            <div className='wide'>
+              <img src={BE8}loading='lazy' />
+            </div>
+            <div className='big'>
+              <img src={BE6} loading='lazy'/>
+            </div>
+            <div>
+              <img src={BE7} loading='lazy' />
+            </div>
+            <div>
+              <img src={BE10} loading='lazy'/>
+            </div>
+            <div>
+              <img src={BE9} loading='lazy'/>
+            </div>
+          </div>
         </div>
-        <div>
-          <img src={P} />
-        </div>
-        <div>
-          <img src={RP1} />
-        </div>
-        <div className='tall'>
-          <img src={RP3} />
-        </div>
-        <div className='wide'>
-          <img src={RP2} />
-        </div>
-        <div className='big'>
-          <img src={RP4} />
-        </div>
-        <div>
-          <img src={RP5} />
-        </div>
-        <div>
-          <img src={RP6} />
-        </div>
-        <div>
-          <img src={Q} />
-        </div>
-      </div>
-      <div>
-        <h1 id='Phead'>TREKKING AND BEAUTY AT THE PEAK</h1>
-      </div>
-      <div className='grid-wrapper'>
-        <div className='wide'>
-          <img src={P1} />
-        </div>
-        <div>
-          <img src={H1} />
-        </div>
-        <div >
-          <img src={H9} />
-        </div>
-        <div className='tall'>
-          <img src={H3} />
-        </div>
-        <div className='wide'>
-          <img src={H4} />
-        </div>
-        <div className='big' >
-          <img src={H5} />
-        </div>
-        <div >
-          <img src={H6} />
-        </div>
-        <div>
-          <img src={H7} />
-        </div>
-        <div >
-          <img src={H8} />
-        </div>
-      </div>
-      <div> 
-        <h1 id='Phead'>BEACH AND SONG OF THE SEAS</h1>
-      </div>
-      <div className='grid-wrapper'>
-        <div className='wide'>
-          <img src={B1} />
-        </div>
-        <div>
-          <img src={BE2} />
-        </div>
-        <div>
-          <img src={BE3} />
-        </div>
-        <div className='tall'>
-          <img src={BE4} />
-        </div>
-        <div className='wide'>
-          <img src={BE8} />
-        </div>
-        <div className='big'>
-          <img src={BE6} />
-        </div>
-        <div>
-          <img src={BE7} />
-        </div>
-        <div>
-          <img src={BE10} />
-        </div>
-        <div>
-          <img src={BE9} />
-        </div>
-      </div>
-    </div>
+      )}
+    </>
   )
 }
 

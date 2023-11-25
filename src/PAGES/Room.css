@@ -77,3 +77,8 @@ h3 {
     color: white;
     margin-top: 50px;
 }
+#p0
+{
+    backdrop-filter: blur(6px);
+    color: black;
+}
